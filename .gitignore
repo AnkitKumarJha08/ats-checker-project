@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.*
+.env.local
+dist/
+build/
+coverage/
+*.log
+uploads/
+outputs/
+temp/
+venv/
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
